@@ -1,0 +1,375 @@
+/*==============================
+TABLET
+==============================*/
+
+@media(max-width:1024px){
+
+
+    .navbar{
+
+        position:fixed;
+
+        top:90px;
+        right:-100%;
+
+        width:300px;
+
+        height:calc(100vh - 90px);
+
+        background:#111;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        justify-content:center;
+
+        gap:35px;
+
+        transition:.4s;
+
+    }
+
+
+    .navbar.active{
+
+        right:0;
+
+    }
+
+
+    .btn-header{
+
+        display:none;
+
+    }
+
+
+    .menu-mobile{
+
+        display:block;
+
+    }
+
+    .menu-mobile svg{
+
+    width:32px;
+    height:32px;
+
+    }
+
+    .hero h1{
+
+        font-size:5rem;
+
+    }
+
+
+    .sobre-container{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+
+    }
+
+
+    .sobre-imagens{
+
+        min-height:450px;
+
+    }
+
+
+    .location-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .footer-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+}
+
+/*==============================
+MOBILE
+==============================*/
+
+
+@media(max-width:768px){
+
+
+    .header .container{
+
+        height:80px;
+
+    }
+
+
+    .logo img{
+
+        height:55px;
+
+    }
+
+
+    .hero{
+
+        height:100svh;
+
+    }
+
+
+    .hero h1{
+
+        font-size:2.8rem;
+
+    }
+
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+
+    .btn{
+
+        width:100%;
+
+    }
+
+
+    .hero-info{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+    .section-title{
+
+        font-size:3rem;
+
+    }
+
+
+    .sobre{
+
+        padding:80px 0;
+
+    }
+
+
+    .sobre-imagens{
+
+        min-height:350px;
+
+    }
+
+
+    .img-principal{
+
+        width:85%;
+        height:350px;
+
+    }
+
+
+    .img-secundaria{
+
+        width:55%;
+        height:180px;
+
+    }
+
+
+    .sobre-conteudo h2{
+
+        font-size:3rem;
+
+    }
+
+    .beneficios-grid{
+
+    grid-template-columns:1fr;
+
+    }
+
+    .menu-card img{
+
+    height:250px;
+
+    }
+
+    .sobre-diferenciais{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .gallery-grid{
+
+        display:flex;
+
+        flex-direction:column;
+
+    }
+
+
+    .gallery-grid .item{
+
+        height:300px;
+
+    }
+
+
+    .tabs{
+
+        overflow-x:auto;
+
+        justify-content:flex-start;
+
+        padding-bottom:10px;
+
+    }
+
+
+    .tab{
+
+        white-space:nowrap;
+
+    }
+
+
+    .menu-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .reviews{
+
+        gap:10px;
+
+    }
+
+
+    .review-btn{
+
+        width:45px;
+
+        height:45px;
+
+    }
+
+
+    .review-card{
+
+        padding:35px 20px;
+
+    }
+
+
+    .location-info h2{
+
+        font-size:3rem;
+
+    }
+
+
+    .map{
+
+        height:350px;
+
+    }
+
+    .gallery-grid .item{
+
+    grid-column:auto;
+    grid-row:auto;
+
+    height:300px;
+
+    }
+
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .footer-bottom{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+
+    }
+
+
+}
+
+@media(max-width:480px){
+
+
+.hero h1{
+
+    font-size:2.5rem;
+
+}
+
+
+.section-title{
+
+    font-size:2.5rem;
+
+}
+
+
+.sobre-conteudo h2{
+
+    font-size:2.5rem;
+
+}
+
+
+.location-info h2{
+
+    font-size:2.5rem;
+
+}
+
+
+.hero-info{
+
+    font-size:.9rem;
+
+}
+
+
+}
